@@ -1,0 +1,21 @@
+{
+  "TeilnehmerDialog.tsx": {
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Schmidt",
+    "email": "z. B. anna@example.com",
+    "anmerkungen": "Besonderheiten, Wünsche, Allergien, Unverträglichkeiten..."
+  },
+  "SpeisekarteDialog.tsx": {
+    "gerichtname": "z. B. Pasta Carbonara",
+    "beschreibung": "Zutaten, Herkunft, Zubereitungsart...",
+    "preis": "z. B. 12,50",
+    "kategorie": "Wähle eine Kategorie",
+    "restaurant": "z. B. Ristorante Romano"
+  },
+  "BestellungenDialog.tsx": {
+    "gerichte": "Welche Gerichte bestellen?",
+    "teilnehmer": "Für wen ist die Bestellung?",
+    "bestelldatum": "Wann wird bestellt?",
+    "besondere_wuensche": "Sonderwünsche, Allergien, Abneigungen..."
+  }
+}

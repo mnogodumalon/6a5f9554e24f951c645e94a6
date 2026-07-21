@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "Teilnehmer": {
+      "placeholders_set": 4,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Kontaktdaten-Stammdaten (Name, E-Mail, Anmerkungen), nichts berechenbar"
+    },
+    "Speisekarte": {
+      "placeholders_set": 5,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Stammdaten für Gerichte mit Einzelpreisen, keine Applookup-Ketten oder Berechnung erforderlich"
+    },
+    "Bestellungen": {
+      "placeholders_set": 4,
+      "defaults_keys": ["bestelldatum"],
+      "computed_keys": ["_bestellungen_gesamtbetrag"],
+      "reason": "Multipleapplookup auf Speisekarte mit Preis-Target (ARCHETYP 4 Iteration); Gesamtbetrag als virtuelle Summe über alle Gerichte"
+    }
+  }
+}

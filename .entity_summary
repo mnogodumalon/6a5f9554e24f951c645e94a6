@@ -1,0 +1,5 @@
+- Teilnehmer (teilnehmer): vorname[string/text], nachname[string/text], email[string/email], anmerkungen[string/textarea]
+- Speisekarte (speisekarte): gerichtname[string/text], beschreibung[string/textarea], preis[number], kategorie[lookup/select], restaurant[string/text]
+- Bestellungen (bestellungen): gerichte[multipleapplookup/select], teilnehmer[applookup/select], bestelldatum[date/datetimeminute], besondere_wuensche[string/textarea]
+  → gerichte links to app_id 6a5f953e6ab981fb1e5d321a
+  → teilnehmer links to app_id 6a5f9536ae11e38b4337987d
