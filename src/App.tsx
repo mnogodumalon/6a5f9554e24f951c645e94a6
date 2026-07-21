@@ -14,6 +14,7 @@ import SpeisekarteDetailPage from '@/pages/SpeisekarteDetailPage';
 import BestellungenPage from '@/pages/BestellungenPage';
 import BestellungenDetailPage from '@/pages/BestellungenDetailPage';
 // <custom:imports>
+const BestellungAufgebenPage = lazy(() => import('@/pages/intents/BestellungAufgebenPage'));
 // </custom:imports>
 
 // Lazy: public pages live outside <Layout> and only load on /#/public/:slug —
@@ -38,6 +39,7 @@ export default function App() {
                 <Route path="bestellungen/:id" element={<BestellungenDetailPage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/bestellung-aufgeben" element={<Suspense fallback={null}><BestellungAufgebenPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>
